@@ -1,0 +1,300 @@
+/* ===== Estilos gerais: usados nas duas páginas ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #c0e2c9;
+    color: #202020;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #b9b8b8;
+    border-radius: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* Abas para navegar entre Login e Cadastro */
+.tabs {
+    display: flex;
+    /* distante entre itens */
+    gap: 30px;
+    border-bottom: 1px solid #b9b8b8;
+    margin-bottom: 15px;
+}
+
+.tab {
+    display: inline-block;
+    padding-bottom: 12px;
+    color: #555555;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tab:hover {
+    color: #005438;
+}
+
+.tab.active {
+    color: #005438;
+    border-bottom: 3px solid #005438;
+}
+
+h1 {
+    margin-bottom: 12px;
+    font-size: 30px;
+}
+
+.intro {
+    margin-bottom: 20px;
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.divider {
+    margin: 20px 0 28px;
+    border: 0;
+    border-top: 1px solid #eeeeee;
+}
+
+/* Campos de texto */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label,
+.field-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    min-height: 54px;
+    padding: 0 14px;
+    border: 1px solid #b9b8b8;
+    border-radius: 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-box:focus-within {
+    border-color: #005438;
+    box-shadow: 0 0 0 2px rgba(0, 84, 56, 0.08);
+}
+
+.input-icon {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: #52636a;
+    stroke-width: 2;
+}
+
+.input-box input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #202020;
+    font-size: 15px;
+}
+
+.input-box input::placeholder {
+    color: #a5a5a5;
+}
+
+.password-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.password-heading label {
+    margin-bottom: 8px;
+}
+
+.forgot-link {
+    margin-bottom: 8px;
+    color: #005438;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+.show-password {
+    display: flex;
+    align-items: center;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.show-password svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: #52636a;
+    stroke-width: 2;
+}
+
+/* Opções de seleção */
+.choice-group {
+    margin: 18px 0;
+    padding: 14px 16px 16px;
+    border: 1px solid #dedede;
+    border-radius: 12px;
+}
+
+.choice-group legend {
+    padding: 0 6px;
+    color: #444444;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.choice-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 24px;
+    padding-top: 8px;
+}
+
+.choice-list label,
+.remember label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #555555;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.choice-list input,
+.remember input {
+    width: 18px;
+    height: 18px;
+    accent-color: #005438;
+    cursor: pointer;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 6px 0 28px;
+}
+
+.select-field {
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 12px;
+    border: 1px solid #d8d8d8;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #444444;
+    font-size: 15px;
+}
+
+/* Botão principal */
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 58px;
+    border: 0;
+    border-radius: 12px;
+    background-color: #005438;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #003e2a;
+}
+
+.btn svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 2.5;
+}
+
+/* Texto auxiliar */
+.form-note {
+    margin-top: 16px;
+    color: #777777;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Ajustes para telas pequenas */
+@media (max-width: 600px) {
+    .container {
+        padding: 14px;
+    }
+
+    .card {
+        padding: 24px 19px;
+        border-radius: 16px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .intro {
+        font-size: 14px;
+    }
+
+    .tabs {
+        gap: 24px;
+    }
+
+    .choice-list {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .password-heading {
+        align-items: flex-start;
+    }
+
+    .forgot-link {
+        font-size: 12px;
+    }
+}

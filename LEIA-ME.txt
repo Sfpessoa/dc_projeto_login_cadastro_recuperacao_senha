@@ -1,0 +1,17 @@
+PROJETO LOGIN E CADASTRO data 14/12/26
+
+Arquivos:
+- login.html: tela de acesso.
+- cadastro.html: formulário de cadastro.
+- recuperar-senha.html: tela demonstrativa de recuperação de senha.
+- style.css: estilos compartilhados pelas páginas.
+
+Como abrir:
+1. Extraia todos os arquivos para a mesma pasta.
+2. Abra o arquivo login.html no navegador.
+3. Use as abas Cadastro e Login para navegar entre as páginas.
+
+Observação:
+Este projeto é apenas a parte visual (front-end). Os formulários ainda não
+salvam usuários nem enviam emails. Para isso, será necessário criar um
+back-end ou conectar um serviço de autenticação.

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <section class="card">
+
+            <!-- Links para trocar de página -->
+            <nav class="tabs" aria-label="Navegação principal">
+                <a class="tab active" href="cadastro.html">Cadastro</a>
+                <a class="tab" href="login.html">Login</a>
+            </nav>
+
+            <header>
+                <h1>Cadastro</h1>
+                <p class="intro">Preencha seus dados para criar sua conta.</p>
+            </header>
+
+            <hr class="divider">
+
+            <form action="#" method="post">
+
+                <div class="form-group">
+                    <label for="nome">Nome</label>
+                    <div class="input-box">
+                        <input type="text" id="nome" name="nome"
+                               placeholder="Digite seu nome completo" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <div class="input-box">
+                        <input type="email" id="email" name="email"
+                               placeholder="email@exemplo.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="nascimento">Data de Nascimento</label>
+                    <div class="input-box">
+                        <input type="date" id="nascimento" name="nascimento" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="celular">Celular</label>
+                    <div class="input-box">
+                        <input type="tel" id="celular" name="celular"
+                               placeholder="(99) 9 9999-9999">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="senha">Senha</label>
+                    <div class="input-box">
+                        <input type="password" id="senha" name="senha"
+                               placeholder="Crie uma senha com no mínimo 8 caracteres"
+                               minlength="8" required>
+                    </div>
+                </div>
+
+                <fieldset class="choice-group">
+                    <legend>Nível de Programador</legend>
+                    <div class="choice-list">
+                        <label>
+                            <input type="radio" name="nivel" value="junior" checked>
+                            Júnior
+                        </label>
+                        <label>
+                            <input type="radio" name="nivel" value="pleno">
+                            Pleno
+                        </label>
+                        <label>
+                            <input type="radio" name="nivel" value="senior">
+                            Sênior
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="choice-group">
+                    <legend>Stacks</legend>
+                    <div class="choice-list">
+                        <label>
+                            <input type="checkbox" name="stacks" value="html">
+                            HTML
+                        </label>
+                        <label>
+                            <input type="checkbox" name="stacks" value="css">
+                            CSS
+                        </label>
+                        <label>
+                            <input type="checkbox" name="stacks" value="javascript">
+                            JavaScript
+                        </label>
+                        <label>
+                            <input type="checkbox" name="stacks" value="ia">
+                            Desenvolvimento IA
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="escolaridade">Escolaridade</label>
+                    <select class="select-field" id="escolaridade" name="escolaridade" required>
+                        <option value="">Escolha uma opção</option>
+                        <option value="fundamental">Ensino Fundamental</option>
+                        <option value="medio">Ensino Médio</option>
+                        <option value="tecnico">Ensino Técnico</option>
+                        <option value="superior">Ensino Superior</option>
+                        <option value="pos">Pós-graduação</option>
+                    </select>
+                </div>
+
+                <button class="btn" type="submit">Criar conta</button>
+            </form>
+
+            <p class="form-note">Já tem uma conta?
+                <a class="forgot-link" href="login.html">Voltar para Login</a>.
+            </p>
+        </section>
+    </main>
+
+</body>
+</html>
